@@ -4,7 +4,6 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "postinstall": "node scripts/fix-lockfile-registry.mjs",
     "setup": "jay-stack-cli setup",
     "dev": "jay-stack-cli dev",
     "agent-kit": "jay-stack-cli agent-kit",
@@ -17,7 +16,9 @@
     "serve": "jay-stack-cli serve",
     "deploy": "jay-stack-cli run wix-deploy/deploy --exclude-plugins aiditor",
     "deploy:serve": "node serve.mjs",
-    "test": ":"
+    "test": ":",
+    "postinstall": "node scripts/fix-lockfile-registry.mjs",
+    "fix-lockfile": "node scripts/fix-lockfile-registry.mjs"
   },
   "dependencies": {
     "@jay-framework/aiditor-galleries": "^0.26.8",
