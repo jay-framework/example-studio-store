@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "957d21ee-6687-4955-a0b0-d075df3b813b",
+  "title": "Untitled · Dec 6, 19:25",
+  "createdAt": "2026-12-06T17:25:23.076Z",
+  "updatedAt": "2026-12-06T17:25:23.079Z",
+  "activeArtboardId": "361cd074-4d5a-483f-976b-5354a484aa8b",
+  "artboards": [
+    {
+      "id": "361cd074-4d5a-483f-976b-5354a484aa8b",
+      "planePosition": {
+        "leftPx": 9332,
+        "topPx": 9710
+      },
+      "selectedPageUrl": "/",
+      "selectedPreviewPath": "/",
+      "stageWidthPx": 1280,
+      "previewBreakpoint": "desktop",
+      "freezeId": null,
+      "frozenPreviewPath": null,
+      "previewContentHeightPx": 1321,
+      "visualAnnotations": []
+    }
+  ],
+  "threads": [],
+  "agent": {
+    "managerSummary": "",
+    "lanes": []
+  }
+}
