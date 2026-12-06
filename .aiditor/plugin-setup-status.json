@@ -4,15 +4,15 @@
     "configFiles": [
       "config/.wix.yaml"
     ],
-    "message": "🔧 Setting up plugins...\n\n[buildStart] Vite detected: true\n[wix-server-client] Initializing Wix client configuration...\n[wix-cart] Initializing Wix Cart service...\n[wix-cart] Server initialization complete\n[wix-stores] Initializing Wix Stores service...\n[wix-stores] URL templates: product=\"/products/{slug}\", category=\"none\"\n[wix-stores] Server initialization complete\n📦 wix-server-client\n   ✅ Services verified\n   Wix client connected (site: 83d9e772...)\n\nSetup complete: 1 configured",
-    "checkedAt": "2026-06-18T12:54:38.878Z"
+    "message": "🔧 Setting up plugins...\n\n[buildStart] Vite detected: true\n📦 wix-server-client\n   Wix client connected (site: 83d9e772...)\n[wix-server-client] Initializing Wix client configuration...\n   ✅ Services initialized\n\nSetup complete: 1 configured",
+    "checkedAt": "2026-12-06T17:49:10.293Z"
   },
   "wix-stores": {
-    "setupStatus": "configured",
+    "setupStatus": "error",
     "configFiles": [
       "config/.wix-stores.yaml"
     ],
-    "message": "🔧 Setting up plugins...\n\n[buildStart] Vite detected: true\n[wix-server-client] Initializing Wix client configuration...\n[wix-cart] Initializing Wix Cart service...\n[wix-cart] Server initialization complete\n[wix-stores] Initializing Wix Stores service...\n[wix-stores] URL templates: product=\"/products/{slug}\", category=\"none\"\n[wix-stores] Server initialization complete\n📦 wix-stores\n   ✅ Services verified\n   Wix Stores configured (product URL: /products/{slug})\n\nSetup complete: 1 configured",
-    "checkedAt": "2026-06-18T12:54:41.133Z"
+    "message": "🔧 Setting up plugins...\n\n[buildStart] Vite detected: true\n📦 wix-stores\n   ❌ Wix client not available. Run setup for wix-server-client first.\n\nSetup complete: 1 error(s)",
+    "checkedAt": "2026-12-06T17:49:11.170Z"
   }
 }
