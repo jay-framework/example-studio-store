@@ -1,7 +1,8 @@
 {
+  "specVersion": "1.0",
   "entries": [
     {
-      "identifier": "urn:air:studio:catalog:products",
+      "identifier": "urn:air:studio.example.com:catalog:products",
       "displayName": "STUDIO Product Catalog",
       "type": "application/ld+json",
       "url": "https://studio.example.com/sitemap.xml",
