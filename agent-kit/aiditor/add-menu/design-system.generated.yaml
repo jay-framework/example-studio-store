@@ -1,0 +1,1147 @@
+items:
+  - id: design-system:color-bg
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: bg
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "bg" with value #ffffff from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "bg" (#ffffff) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#ffffff;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#ffffff</div>
+        </div></div>
+  - id: design-system:color-surface
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: surface
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "surface" with value #f0f0f0 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "surface" (#f0f0f0) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#f0f0f0;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#f0f0f0</div>
+        </div></div>
+  - id: design-system:color-hover
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: hover
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "hover" with value #e8e8e8 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "hover" (#e8e8e8) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#e8e8e8;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#e8e8e8</div>
+        </div></div>
+  - id: design-system:color-inverse
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: inverse
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "inverse" with value #0a0a0a from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "inverse" (#0a0a0a) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#0a0a0a;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#0a0a0a</div>
+        </div></div>
+  - id: design-system:color-text
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: text
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "text" with value #0a0a0a from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "text" (#0a0a0a) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#0a0a0a;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#0a0a0a</div>
+        </div></div>
+  - id: design-system:color-text-secondary
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: text-secondary
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "text-secondary" with value #4a4a4a from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "text-secondary" (#4a4a4a) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#4a4a4a;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#4a4a4a</div>
+        </div></div>
+  - id: design-system:color-text-muted
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: text-muted
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "text-muted" with value #8a8a8a from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "text-muted" (#8a8a8a) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#8a8a8a;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#8a8a8a</div>
+        </div></div>
+  - id: design-system:color-text-inverse
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: text-inverse
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "text-inverse" with value #ffffff from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "text-inverse" (#ffffff) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#ffffff;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#ffffff</div>
+        </div></div>
+  - id: design-system:color-border
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: border
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "border" with value #0a0a0a from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "border" (#0a0a0a) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#0a0a0a;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#0a0a0a</div>
+        </div></div>
+  - id: design-system:color-border-light
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: border-light
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "border-light" with value #cccccc from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "border-light" (#cccccc) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#cccccc;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#cccccc</div>
+        </div></div>
+  - id: design-system:color-accent.base
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: accent.base
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "accent.base" with value #00e5ff from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "accent.base" (#00e5ff) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#00e5ff;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#00e5ff</div>
+        </div></div>
+  - id: design-system:color-accent.hover
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: accent.hover
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "accent.hover" with value #00b8cc from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "accent.hover" (#00b8cc) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#00b8cc;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#00b8cc</div>
+        </div></div>
+  - id: design-system:color-accent.dark
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: accent.dark
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "accent.dark" with value #00a3b3 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "accent.dark" (#00a3b3) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#00a3b3;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#00a3b3</div>
+        </div></div>
+  - id: design-system:color-accent-alt
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: accent-alt
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "accent-alt" with value #ff00e5 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "accent-alt" (#ff00e5) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#ff00e5;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#ff00e5</div>
+        </div></div>
+  - id: design-system:color-success
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: success
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "success" with value #00ff88 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "success" (#00ff88) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#00ff88;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#00ff88</div>
+        </div></div>
+  - id: design-system:color-warning
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: warning
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "warning" with value #ffe500 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "warning" (#ffe500) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#ffe500;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#ffe500</div>
+        </div></div>
+  - id: design-system:color-error
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: error
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "error" with value #ff3d3d from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "error" (#ff3d3d) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#ff3d3d;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#ff3d3d</div>
+        </div></div>
+  - id: design-system:color-success-text
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: success-text
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "success-text" with value #007a3d from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "success-text" (#007a3d) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#007a3d;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#007a3d</div>
+        </div></div>
+  - id: design-system:color-warning-text
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: warning-text
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "warning-text" with value #7a6500 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "warning-text" (#7a6500) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#7a6500;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#7a6500</div>
+        </div></div>
+  - id: design-system:color-error-text
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: error-text
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "error-text" with value #c40000 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "error-text" (#c40000) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#c40000;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#c40000</div>
+        </div></div>
+  - id: design-system:color-success-bg
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: success-bg
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "success-bg" with value #d9ffed from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "success-bg" (#d9ffed) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#d9ffed;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#d9ffed</div>
+        </div></div>
+  - id: design-system:color-warning-bg
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: warning-bg
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "warning-bg" with value #fffbd9 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "warning-bg" (#fffbd9) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#fffbd9;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#fffbd9</div>
+        </div></div>
+  - id: design-system:color-error-bg
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: error-bg
+    category: Studio Brutalist
+    subCategory: Colors
+    browse:
+      size: small
+    prompt: 'Use color token "error-bg" with value #ffe2e2 from DESIGN.md.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the color token "error-bg" (#ffe2e2) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:6px;background:#ffe2e2;border:1px solid rgba(0,0,0,0.1);"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">#ffe2e2</div>
+        </div></div>
+  - id: design-system:typography-display
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: display
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "display" from DESIGN.md: Space Grotesk, 96px, weight 700, line-height 1.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "display" (Space Grotesk, 96px, weight 700, line-height 1) from DESIGN.md at this
+        location.
+    browse:
+      size: large
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:96px;font-weight:700;line-height:1;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">display: Space Grotesk, 96px, weight 700, line-height 1</div>
+        </div></div>
+  - id: design-system:typography-display-sm
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: display-sm
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "display-sm" from DESIGN.md: Space Grotesk, 64px, weight 700, line-height 1.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "display-sm" (Space Grotesk, 64px, weight 700, line-height 1) from DESIGN.md at this
+        location.
+    browse:
+      size: large
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:64px;font-weight:700;line-height:1;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">display-sm: Space Grotesk, 64px, weight 700, line-height 1</div>
+        </div></div>
+  - id: design-system:typography-headline
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: headline
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "headline" from DESIGN.md: Space Grotesk, 36px, weight 700, line-height 1.2.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "headline" (Space Grotesk, 36px, weight 700, line-height 1.2) from DESIGN.md at this
+        location.
+    browse:
+      size: large
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:36px;font-weight:700;line-height:1.2;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">headline: Space Grotesk, 36px, weight 700, line-height 1.2</div>
+        </div></div>
+  - id: design-system:typography-title-lg
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: title-lg
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "title-lg" from DESIGN.md: Space Grotesk, 28px, weight 700, line-height 1.2.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "title-lg" (Space Grotesk, 28px, weight 700, line-height 1.2) from DESIGN.md at this
+        location.
+    browse:
+      size: large
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:28px;font-weight:700;line-height:1.2;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">title-lg: Space Grotesk, 28px, weight 700, line-height 1.2</div>
+        </div></div>
+  - id: design-system:typography-title
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: title
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "title" from DESIGN.md: Space Grotesk, 24px, weight 700, line-height 1.2.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "title" (Space Grotesk, 24px, weight 700, line-height 1.2) from DESIGN.md at this
+        location.
+    browse:
+      size: large
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:24px;font-weight:700;line-height:1.2;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">title: Space Grotesk, 24px, weight 700, line-height 1.2</div>
+        </div></div>
+  - id: design-system:typography-subtitle
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: subtitle
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "subtitle" from DESIGN.md: Space Grotesk, 18px, weight 700, line-height 1.5.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "subtitle" (Space Grotesk, 18px, weight 700, line-height 1.5) from DESIGN.md at this
+        location.
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:18px;font-weight:700;line-height:1.5;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">subtitle: Space Grotesk, 18px, weight 700, line-height 1.5</div>
+        </div></div>
+  - id: design-system:typography-body
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: body
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "body" from DESIGN.md: Space Grotesk, 16px, weight 400, line-height 1.5.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "body" (Space Grotesk, 16px, weight 400, line-height 1.5) from DESIGN.md at this
+        location.
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:16px;font-weight:400;line-height:1.5;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">body: Space Grotesk, 16px, weight 400, line-height 1.5</div>
+        </div></div>
+  - id: design-system:typography-body-sm
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: body-sm
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "body-sm" from DESIGN.md: Space Grotesk, 14px, weight 400, line-height 1.7.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "body-sm" (Space Grotesk, 14px, weight 400, line-height 1.7) from DESIGN.md at this
+        location.
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Grotesk,sans-serif;font-size:14px;font-weight:400;line-height:1.7;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">body-sm: Space Grotesk, 14px, weight 400, line-height 1.7</div>
+        </div></div>
+  - id: design-system:typography-label
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: label
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "label" from DESIGN.md: Space Mono, 12px, weight 700, line-height 1.5.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "label" (Space Mono, 12px, weight 700, line-height 1.5) from DESIGN.md at this
+        location.
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Mono,sans-serif;font-size:12px;font-weight:700;line-height:1.5;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">label: Space Mono, 12px, weight 700, line-height 1.5</div>
+        </div></div>
+  - id: design-system:typography-label-sm
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: label-sm
+    category: Studio Brutalist
+    subCategory: Typography
+    prompt: 'Apply typography preset "label-sm" from DESIGN.md: Space Mono, 11px, weight 700, line-height 1.5.'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the typography preset "label-sm" (Space Mono, 11px, weight 700, line-height 1.5) from DESIGN.md at this
+        location.
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="font-family:Space Mono,sans-serif;font-size:11px;font-weight:700;line-height:1.5;margin:0;">The quick brown fox</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">label-sm: Space Mono, 11px, weight 700, line-height 1.5</div>
+        </div></div>
+  - id: design-system:spacing-4
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '4'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "4" with value 4px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "4" (4px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:4px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">4px</div>
+        </div></div>
+  - id: design-system:spacing-6
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '6'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "6" with value 6px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "6" (6px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:6px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">6px</div>
+        </div></div>
+  - id: design-system:spacing-8
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '8'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "8" with value 8px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "8" (8px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:8px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">8px</div>
+        </div></div>
+  - id: design-system:spacing-10
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '10'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "10" with value 10px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "10" (10px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:10px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">10px</div>
+        </div></div>
+  - id: design-system:spacing-12
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '12'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "12" with value 12px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "12" (12px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:12px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">12px</div>
+        </div></div>
+  - id: design-system:spacing-16
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '16'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "16" with value 16px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "16" (16px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:16px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">16px</div>
+        </div></div>
+  - id: design-system:spacing-20
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '20'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "20" with value 20px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "20" (20px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:20px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">20px</div>
+        </div></div>
+  - id: design-system:spacing-24
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '24'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "24" with value 24px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: small
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "24" (24px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:24px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">24px</div>
+        </div></div>
+  - id: design-system:spacing-32
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '32'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "32" with value 32px from DESIGN.md for padding, margin, or gap.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "32" (32px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:32px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">32px</div>
+        </div></div>
+  - id: design-system:spacing-40
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '40'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "40" with value 40px from DESIGN.md for padding, margin, or gap.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "40" (40px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:40px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">40px</div>
+        </div></div>
+  - id: design-system:spacing-48
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '48'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "48" with value 48px from DESIGN.md for padding, margin, or gap.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "48" (48px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:48px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">48px</div>
+        </div></div>
+  - id: design-system:spacing-64
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '64'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "64" with value 64px from DESIGN.md for padding, margin, or gap.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "64" (64px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:64px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">64px</div>
+        </div></div>
+  - id: design-system:spacing-80
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '80'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "80" with value 80px from DESIGN.md for padding, margin, or gap.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "80" (80px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:80px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">80px</div>
+        </div></div>
+  - id: design-system:spacing-120
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: '120'
+    category: Studio Brutalist
+    subCategory: Spacing
+    prompt: Use spacing token "120" with value 120px from DESIGN.md for padding, margin, or gap.
+    browse:
+      size: large
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the spacing token "120" (120px) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="display:flex;align-items:center;gap:0;">
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:2px 0 0 2px;"></div>
+            <div style="width:120px;height:24px;background:repeating-linear-gradient(45deg,#e0f2fe,#e0f2fe 2px,#bae6fd 2px,#bae6fd 4px);"></div>
+            <div style="width:16px;height:24px;background:#cbd5e1;border-radius:0 2px 2px 0;"></div>
+          </div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">120px</div>
+        </div></div>
+  - id: design-system:rounded-none
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: none
+    category: Studio Brutalist
+    subCategory: Rounded
+    browse:
+      size: small
+    prompt: Use border-radius token "none" with value 0 from DESIGN.md.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the border-radius token "none" (0) from DESIGN.md at this location.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope {  }</style><div
+        style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:sans-serif;height:100%;">
+          <div style="width:40px;height:40px;border-radius:0;background:#e2e8f0;border:1.5px solid #94a3b8;"></div>
+          <div style="font-size:10px;color:#888;font-family:monospace;">0</div>
+        </div></div>
+  - id: design-system:breakpoint-small
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: small (480px)
+    category: Studio Brutalist
+    subCategory: Breakpoints
+    prompt: 'Use breakpoint "small" at max-width 480px from DESIGN.MD: @media (max-width: 480px) { ... }'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Add a responsive breakpoint at "small" (480px) from DESIGN.md for this element.
+  - id: design-system:breakpoint-mobile
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: mobile (600px)
+    category: Studio Brutalist
+    subCategory: Breakpoints
+    prompt: 'Use breakpoint "mobile" at max-width 600px from DESIGN.MD: @media (max-width: 600px) { ... }'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Add a responsive breakpoint at "mobile" (600px) from DESIGN.md for this element.
+  - id: design-system:breakpoint-tablet
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: tablet (768px)
+    category: Studio Brutalist
+    subCategory: Breakpoints
+    prompt: 'Use breakpoint "tablet" at max-width 768px from DESIGN.MD: @media (max-width: 768px) { ... }'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Add a responsive breakpoint at "tablet" (768px) from DESIGN.md for this element.
+  - id: design-system:breakpoint-desktop
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: desktop (1024px)
+    category: Studio Brutalist
+    subCategory: Breakpoints
+    prompt: 'Use breakpoint "desktop" at max-width 1024px from DESIGN.MD: @media (max-width: 1024px) { ... }'
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Add a responsive breakpoint at "desktop" (1024px) from DESIGN.md for this element.
+  - id: design-system:animation-fast
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: fast
+    category: Studio Brutalist
+    subCategory: Animations
+    prompt: >-
+      Use animation preset "fast" from DESIGN.md: 100ms, ease. Apply to transition-duration and
+      transition-timing-function.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the animation preset "fast" (100ms, ease) from DESIGN.md to this element's transitions.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope { .anim-preview {
+        width:40px;height:40px;border-radius:6px;background:#8b5cf6;transition:transform 100ms ease;cursor:pointer; }
+        .anim-preview:hover { transform:scale(1.3); } }</style><div
+        style="display:flex;align-items:center;gap:10px;font-family:sans-serif;">
+            <div class="anim-preview"></div>
+            <div>
+              <div style="font-size:12px;font-weight:600;">fast</div>
+              <div style="font-size:11px;color:#888;font-family:monospace;">100ms, ease</div>
+              <div style="font-size:10px;color:#aaa;">hover to preview</div>
+            </div>
+          </div></div>
+  - id: design-system:animation-base
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: base
+    category: Studio Brutalist
+    subCategory: Animations
+    prompt: >-
+      Use animation preset "base" from DESIGN.md: 150ms, ease. Apply to transition-duration and
+      transition-timing-function.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the animation preset "base" (150ms, ease) from DESIGN.md to this element's transitions.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope { .anim-preview {
+        width:40px;height:40px;border-radius:6px;background:#8b5cf6;transition:transform 150ms ease;cursor:pointer; }
+        .anim-preview:hover { transform:scale(1.3); } }</style><div
+        style="display:flex;align-items:center;gap:10px;font-family:sans-serif;">
+            <div class="anim-preview"></div>
+            <div>
+              <div style="font-size:12px;font-weight:600;">base</div>
+              <div style="font-size:11px;color:#888;font-family:monospace;">150ms, ease</div>
+              <div style="font-size:10px;color:#aaa;">hover to preview</div>
+            </div>
+          </div></div>
+  - id: design-system:animation-slow
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: slow
+    category: Studio Brutalist
+    subCategory: Animations
+    prompt: >-
+      Use animation preset "slow" from DESIGN.md: 250ms, ease. Apply to transition-duration and
+      transition-timing-function.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: Apply the animation preset "slow" (250ms, ease) from DESIGN.md to this element's transitions.
+    presentation:
+      type: html-fragment
+      html: >-
+        <div><style>@scope { .anim-preview {
+        width:40px;height:40px;border-radius:6px;background:#8b5cf6;transition:transform 250ms ease;cursor:pointer; }
+        .anim-preview:hover { transform:scale(1.3); } }</style><div
+        style="display:flex;align-items:center;gap:10px;font-family:sans-serif;">
+            <div class="anim-preview"></div>
+            <div>
+              <div style="font-size:12px;font-weight:600;">slow</div>
+              <div style="font-size:11px;color:#888;font-family:monospace;">250ms, ease</div>
+              <div style="font-size:10px;color:#aaa;">hover to preview</div>
+            </div>
+          </div></div>
+  - id: design-system:component-button-primary
+    pluginName: design-system-validator
+    packageName: '@jay-framework/design-system-validator'
+    title: button-primary
+    category: Studio Brutalist
+    subCategory: Components
+    prompt: >-
+      Apply the "button-primary" component spec from DESIGN.md. Required styles: backgroundColor: {colors.inverse}
+      (#0a0a0a), textColor: {colors.text-inverse} (#ffffff), rounded: {rounded.none} (0). The design-system validator
+      will flag mismatches.
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: >-
+        Apply the "button-primary" component styles (backgroundColor: {colors.inverse} (#0a0a0a), textColor:
+        {colors.text-inverse} (#ffffff), rounded: {rounded.none} (0)) from DESIGN.md to this element.
+    presentation:
+      type: html-fragment
+      html: |-
+        <div><style>@scope {  }</style><div style="font-family:sans-serif;">
+          <div style="background-color:#0a0a0a;color:#ffffff;border-radius:0;padding:8px 16px;display:inline-block;font-size:13px;min-width:80px;text-align:center;">button-primary</div>
+          <div style="font-size:10px;color:#888;margin-top:6px;font-family:monospace;">backgroundColor: {colors.inverse} (#0a0a0a), textColor: {colors.text-inverse} (#ffffff), rounded: {rounded.none} (0)</div>
+        </div></div>

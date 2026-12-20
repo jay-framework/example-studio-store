@@ -71,7 +71,7 @@
 
     .site-nav a {
       font-family: var(--font-mono);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--text-inverse);
       text-transform: uppercase;
