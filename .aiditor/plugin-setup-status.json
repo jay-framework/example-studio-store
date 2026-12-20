@@ -5,7 +5,7 @@
       "config/.wix.yaml"
     ],
     "message": "🔧 Setting up plugins...\n\n[buildStart] Vite detected: true\n📦 wix-server-client\n   Wix client connected (site: 83d9e772...)\n[wix-server-client] Initializing Wix client configuration...\n   ✅ Services initialized\n\nSetup complete: 1 configured",
-    "checkedAt": "2026-12-06T17:49:10.293Z"
+    "checkedAt": "2026-12-20T19:51:48.579Z"
   },
   "wix-stores": {
     "setupStatus": "error",
@@ -13,6 +13,6 @@
       "config/.wix-stores.yaml"
     ],
     "message": "🔧 Setting up plugins...\n\n[buildStart] Vite detected: true\n📦 wix-stores\n   ❌ Wix client not available. Run setup for wix-server-client first.\n\nSetup complete: 1 error(s)",
-    "checkedAt": "2026-12-06T17:49:11.170Z"
+    "checkedAt": "2026-12-20T19:51:49.421Z"
   }
 }

@@ -69,9 +69,9 @@
       gap: 32px;
     }
 
-    .site-nav a {
+    .site-nav a:not(.cart-indicator) {
       font-family: var(--font-mono);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--text-inverse);
       text-transform: uppercase;
@@ -80,8 +80,8 @@
       border-bottom: 2px solid transparent;
     }
 
-    .site-nav a:hover,
-    .site-nav a.active {
+    .site-nav a:not(.cart-indicator):hover,
+    .site-nav a:not(.cart-indicator).active {
       color: var(--accent);
       border-bottom-color: var(--accent);
     }
@@ -93,11 +93,12 @@
       gap: 10px;
       padding: 10px 16px;
       background: transparent;
-      border: 2px solid var(--text-inverse);
+      border: var(--border-width) solid var(--text-inverse);
       color: var(--text-inverse);
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 700;
+      line-height: 1;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       transition: all var(--transition-fast);

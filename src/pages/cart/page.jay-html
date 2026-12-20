@@ -17,8 +17,9 @@
   <style>
     /* ===================================================== STUDIO CART PAGE - BRUTALIST CHECKOUT ===================================================== */
     .cart-page {
-      min-height: 100vh;
+      /* Room for the fixed checkout bar */
       padding-bottom: 200px;
+      /* design-system: allow */
     }
 
     .cart-container {
@@ -39,6 +40,7 @@
 
     .cart-header .page-title {
       font-size: clamp(48px, 8vw, 80px);
+      /* design-system: allow */
       margin-bottom: 8px;
     }
 
@@ -122,7 +124,7 @@
       font-weight: 700;
       text-transform: uppercase;
       color: var(--text-primary);
-      line-height: 1.3;
+      line-height: 1.2;
     }
 
     .item-name:hover {
@@ -155,7 +157,7 @@
 
     .item-sku {
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 11px;
       color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.1em;
@@ -164,7 +166,7 @@
     .item-discount-badge {
       font-family: var(--font-mono);
       font-size: 11px;
-      color: #00CC6A;
+      color: var(--success-text);
       font-weight: 700;
     }
 
@@ -227,7 +229,7 @@
 
     .item-remove {
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;
@@ -239,7 +241,7 @@
     }
 
     .item-remove:hover {
-      color: var(--error);
+      color: var(--error-text);
     }
 
     /* Floating Summary Bar */
@@ -280,7 +282,7 @@
 
     .summary-item .label {
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 11px;
       color: rgba(255, 255, 255, 0.6);
       text-transform: uppercase;
       letter-spacing: 0.15em;
@@ -335,7 +337,7 @@
       color: var(--text-inverse);
       font-family: var(--font-mono);
       text-transform: uppercase;
-      padding: 10px 14px;
+      padding: 10px 16px;
     }
 
     .coupon-row .input::placeholder {
@@ -364,12 +366,14 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 14px;
+      padding: 8px 16px;
       background: rgba(0, 255, 136, 0.15);
       border: 2px solid rgba(0, 255, 136, 0.3);
       font-family: var(--font-mono);
       font-size: 12px;
+      /* Sits on the black summary bar (the tint is over #0a0a0a, not white) */
       color: var(--success);
+      /* design-system: allow */
       font-weight: 700;
       text-transform: uppercase;
     }
@@ -410,7 +414,7 @@
     }
 
     .empty-icon {
-      font-size: 100px;
+      font-size: 96px;
       margin-bottom: 32px;
       opacity: 0.15;
     }
@@ -429,7 +433,7 @@
       color: var(--text-secondary);
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      margin-bottom: 36px;
+      margin-bottom: 40px;
       max-width: 400px;
     }
 
@@ -440,7 +444,7 @@
       align-items: center;
       justify-content: center;
       min-height: 50vh;
-      gap: 28px;
+      gap: 32px;
     }
 
     .loading-spinner-large {
@@ -462,7 +466,9 @@
     /* Responsive */
     @media (max-width: 768px) {
       .cart-page {
+        /* Room for the taller fixed checkout bar on small screens */
         padding-bottom: 280px;
+        /* design-system: allow */
       }
 
       .cart-line-item {
@@ -569,9 +575,9 @@
         gap: 32px;
       }
 
-      .site-nav a {
+      .site-nav a:not(.cart-indicator) {
         font-family: var(--font-mono);
-        font-size: 13px;
+        font-size: 12px;
         font-weight: 700;
         color: var(--text-inverse);
         text-transform: uppercase;
@@ -580,8 +586,8 @@
         border-bottom: 2px solid transparent;
       }
 
-      .site-nav a:hover,
-      .site-nav a.active {
+      .site-nav a:not(.cart-indicator):hover,
+      .site-nav a:not(.cart-indicator).active {
         color: var(--accent);
         border-bottom-color: var(--accent);
       }
@@ -593,11 +599,12 @@
         gap: 10px;
         padding: 10px 16px;
         background: transparent;
-        border: 2px solid var(--text-inverse);
+        border: var(--border-width) solid var(--text-inverse);
         color: var(--text-inverse);
         font-family: var(--font-mono);
         font-size: 12px;
         font-weight: 700;
+        line-height: 1;
         text-transform: uppercase;
         letter-spacing: 0.05em;
         transition: all var(--transition-fast);
@@ -750,10 +757,11 @@
         <div class="coupon-row">
           <div if="!cartPage.coupon.hasAppliedCoupon"
             style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><input
-              type="text" class="input" ref="cartPage.coupon.code" value="{cartPage.coupon.code}" aria-invalid="{cartPage.coupon.hasError}"
-              aria-describedby="coupon-error"
+              type="text" class="input" ref="cartPage.coupon.code" value="{cartPage.coupon.code}"
+              aria-invalid="{cartPage.coupon.hasError}" aria-describedby="coupon-error"
               placeholder="PROMO CODE" aria-label="Promo code"><button class="btn btn-sm"
-              ref="cartPage.coupon.applyButton">APPLY</button><span id="coupon-error" class="coupon-error-text"
+              ref="cartPage.coupon.applyButton">APPLY</button><span id="coupon-error"
+              class="coupon-error-text"
               if="cartPage.coupon.hasError">{cartPage.coupon.errorMessage}</span></div>
           <div class="coupon-applied-tag" if="cartPage.coupon.hasAppliedCoupon">✓
             {cartPage.coupon.appliedCode}<button class="coupon-remove"

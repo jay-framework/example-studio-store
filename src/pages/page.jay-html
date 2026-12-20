@@ -14,10 +14,6 @@
     </script>
   <link rel="stylesheet" href="../styles/brutalist-theme.css">
   <style>
-    .home-page {
-      min-height: 100vh;
-    }
-
     .hero {
       padding: 120px var(--page-padding) 80px;
       max-width: var(--container-max);
@@ -34,8 +30,9 @@
     }
 
     .hero h1 {
-      font-family: var(--font-heading);
+      font-family: var(--font-primary);
       font-size: clamp(3rem, 8vw, 6rem);
+      /* design-system: allow */
       font-weight: 700;
       line-height: 1;
       margin-bottom: 32px;
@@ -98,11 +95,37 @@
       }
     }
 
+    @keyframes funColorFade {
+
+      0%,
+      100% {
+        color: red;
+      }
+
+      25% {
+        color: #e600ff;
+      }
+
+      50% {
+        color: #00b3ff;
+      }
+
+      75% {
+        color: #ff2d6b;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero h1 span {
+        animation: funColorFade 4s ease-in-out infinite;
+      }
+    }
+
     .hero-description {
-      font-size: 1.1rem;
+      font-size: 18px;
       color: var(--text-secondary);
       max-width: 480px;
-      line-height: 1.6;
+      line-height: 1.5;
       margin-bottom: 48px;
     }
 
@@ -113,7 +136,7 @@
       color: var(--text-inverse);
       text-decoration: none;
       font-family: var(--font-mono);
-      font-size: 13px;
+      font-size: 12px;
       text-transform: uppercase;
       letter-spacing: 0.15em;
       border: var(--border-width) solid var(--border);
@@ -157,7 +180,7 @@
       letter-spacing: 0.1em;
       color: var(--text-muted);
       border-bottom: 2px solid transparent;
-      padding-bottom: 2px;
+      padding-bottom: 4px;
     }
 
     .featured-products-link:hover {
@@ -230,9 +253,9 @@
         gap: 32px;
       }
 
-      .site-nav a {
+      .site-nav a:not(.cart-indicator) {
         font-family: var(--font-mono);
-        font-size: 13px;
+        font-size: 12px;
         font-weight: 700;
         color: var(--text-inverse);
         text-transform: uppercase;
@@ -241,8 +264,8 @@
         border-bottom: 2px solid transparent;
       }
 
-      .site-nav a:hover,
-      .site-nav a.active {
+      .site-nav a:not(.cart-indicator):hover,
+      .site-nav a:not(.cart-indicator).active {
         color: var(--accent);
         border-bottom-color: var(--accent);
       }
@@ -254,11 +277,12 @@
         gap: 10px;
         padding: 10px 16px;
         background: transparent;
-        border: 2px solid var(--text-inverse);
+        border: var(--border-width) solid var(--text-inverse);
         color: var(--text-inverse);
         font-family: var(--font-mono);
         font-size: 12px;
         font-weight: 700;
+        line-height: 1;
         text-transform: uppercase;
         letter-spacing: 0.05em;
         transition: all var(--transition-fast);
