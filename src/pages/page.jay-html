@@ -253,7 +253,7 @@
         gap: 32px;
       }
 
-      .site-nav a {
+      .site-nav a:not(.cart-indicator) {
         font-family: var(--font-mono);
         font-size: 12px;
         font-weight: 700;
@@ -264,8 +264,8 @@
         border-bottom: 2px solid transparent;
       }
 
-      .site-nav a:hover,
-      .site-nav a.active {
+      .site-nav a:not(.cart-indicator):hover,
+      .site-nav a:not(.cart-indicator).active {
         color: var(--accent);
         border-bottom-color: var(--accent);
       }
