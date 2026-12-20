@@ -61,7 +61,8 @@
     .product-gallery {
       position: sticky;
       /* Sticky offset: clears the ~77px sticky site header */
-      top: 100px; /* design-system: allow */
+      top: 100px;
+      /* design-system: allow */
     }
 
     .product-main-image {
@@ -130,7 +131,8 @@
     }
 
     .product-name {
-      font-size: clamp(36px, 5vw, 64px); /* design-system: allow */
+      font-size: clamp(36px, 5vw, 64px);
+      /* design-system: allow */
       font-weight: 700;
       text-transform: uppercase;
       line-height: 1;
@@ -572,11 +574,12 @@
         gap: 10px;
         padding: 10px 16px;
         background: transparent;
-        border: 2px solid var(--text-inverse);
+        border: var(--border-width) solid var(--text-inverse);
         color: var(--text-inverse);
         font-family: var(--font-mono);
         font-size: 12px;
         font-weight: 700;
+        line-height: 1;
         text-transform: uppercase;
         letter-spacing: 0.05em;
         transition: all var(--transition-fast);

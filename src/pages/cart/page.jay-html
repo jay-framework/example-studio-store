@@ -18,7 +18,8 @@
     /* ===================================================== STUDIO CART PAGE - BRUTALIST CHECKOUT ===================================================== */
     .cart-page {
       /* Room for the fixed checkout bar */
-      padding-bottom: 200px; /* design-system: allow */
+      padding-bottom: 200px;
+      /* design-system: allow */
     }
 
     .cart-container {
@@ -38,7 +39,8 @@
     }
 
     .cart-header .page-title {
-      font-size: clamp(48px, 8vw, 80px); /* design-system: allow */
+      font-size: clamp(48px, 8vw, 80px);
+      /* design-system: allow */
       margin-bottom: 8px;
     }
 
@@ -370,7 +372,8 @@
       font-family: var(--font-mono);
       font-size: 12px;
       /* Sits on the black summary bar (the tint is over #0a0a0a, not white) */
-      color: var(--success); /* design-system: allow */
+      color: var(--success);
+      /* design-system: allow */
       font-weight: 700;
       text-transform: uppercase;
     }
@@ -464,7 +467,8 @@
     @media (max-width: 768px) {
       .cart-page {
         /* Room for the taller fixed checkout bar on small screens */
-        padding-bottom: 280px; /* design-system: allow */
+        padding-bottom: 280px;
+        /* design-system: allow */
       }
 
       .cart-line-item {
@@ -595,11 +599,12 @@
         gap: 10px;
         padding: 10px 16px;
         background: transparent;
-        border: 2px solid var(--text-inverse);
+        border: var(--border-width) solid var(--text-inverse);
         color: var(--text-inverse);
         font-family: var(--font-mono);
         font-size: 12px;
         font-weight: 700;
+        line-height: 1;
         text-transform: uppercase;
         letter-spacing: 0.05em;
         transition: all var(--transition-fast);
@@ -752,10 +757,11 @@
         <div class="coupon-row">
           <div if="!cartPage.coupon.hasAppliedCoupon"
             style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><input
-              type="text" class="input" ref="cartPage.coupon.code" value="{cartPage.coupon.code}" aria-invalid="{cartPage.coupon.hasError}"
-              aria-describedby="coupon-error"
+              type="text" class="input" ref="cartPage.coupon.code" value="{cartPage.coupon.code}"
+              aria-invalid="{cartPage.coupon.hasError}" aria-describedby="coupon-error"
               placeholder="PROMO CODE" aria-label="Promo code"><button class="btn btn-sm"
-              ref="cartPage.coupon.applyButton">APPLY</button><span id="coupon-error" class="coupon-error-text"
+              ref="cartPage.coupon.applyButton">APPLY</button><span id="coupon-error"
+              class="coupon-error-text"
               if="cartPage.coupon.hasError">{cartPage.coupon.errorMessage}</span></div>
           <div class="coupon-applied-tag" if="cartPage.coupon.hasAppliedCoupon">✓
             {cartPage.coupon.appliedCode}<button class="coupon-remove"
